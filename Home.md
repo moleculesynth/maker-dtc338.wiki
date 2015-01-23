@@ -14,6 +14,8 @@ Hi from Keely Bitton!
 
 Hello from Rosemary Nielson
 
+Hi, Yea its Ryan K
+
 Hola from Suhaily Erkkila
 
 Hi everyone from Sean Frazier 
