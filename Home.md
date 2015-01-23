@@ -8,6 +8,8 @@ Hello from Cole Benak
 
 Greetings from Cody Moncur
 
+Hey, Hi, Hello from Steven Schmelng
+
 Hi from Keely Bitton!
 
 Hello from Rosemary Nielson
