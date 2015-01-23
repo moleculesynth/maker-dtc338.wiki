@@ -27,3 +27,5 @@ Hello from Harley Rienecker
 Hello from Taran Blankenship
 
 Hello from Jewell Harrington
+
+Hi from Yuriy Kuprikov
