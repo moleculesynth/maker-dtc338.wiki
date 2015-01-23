@@ -17,3 +17,5 @@ Hola from Suhaily Erkkila
 Hello
 
 Hi everyone from Sean Frazier 
+
+Hi from Amanda Hobbs.
