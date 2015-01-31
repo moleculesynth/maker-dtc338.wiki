@@ -15,7 +15,7 @@
 *
 
 ### GROUP C, FEB 13
-*
+*suhaily erkkila, Amanda Hobbs, Jewell Harrington III
 *
 *
 *
