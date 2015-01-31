@@ -4,6 +4,15 @@
 
 ### [Google Group](https://groups.google.com/forum/#!forum/maker_culture_dtc338)
 
+## CLASS PRESENTATIONS
+
+### GROUP B
+
+### GROUP C
+
+### GROUP D
+
+
 * Hello from Alan McGinnis  
 * Hello from Cole Benak
 * Greetings from Cody Moncur
