@@ -6,12 +6,31 @@
 
 ## CLASS PRESENTATIONS
 
-### GROUP B
+### GROUP B, FEB 6
+*
+*
+*
+*
+*
+*
 
-### GROUP C
+### GROUP C, FEB 13
+*
+*
+*
+*
+*
+*
+*
 
-### GROUP D
-
+### GROUP D, FEB 20
+*
+*
+*
+*
+*
+*
+*
 
 * Hello from Alan McGinnis  
 * Hello from Cole Benak
