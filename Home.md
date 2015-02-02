@@ -21,7 +21,7 @@
 *
 
 ### GROUP D, FEB 20
-*
+*Josephine 'Real Bro' Sanders, Ricky 'Original Bro' Leitner
 *
 *
 *
