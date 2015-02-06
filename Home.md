@@ -22,7 +22,7 @@
 
 ### GROUP D, FEB 20
 *Josephine 'Real Bro' Sanders, Ricky 'Original Bro' Leitner, Cole Benak
-*
+* Yuriy Kuprikov
 *
 *
 *
